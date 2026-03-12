@@ -34,7 +34,7 @@ const Contact = ({ visibleSections }: { visibleSections: VisibleSections }) => {
             </div>
 
             <a target="_blank" href="tel:+573103782458" className="font-semibold text-2xl">
-              +57 310 378 2458
+              +57 314 5873 108
             </a>
           </div>
 
