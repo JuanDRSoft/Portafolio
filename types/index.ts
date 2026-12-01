@@ -1,9 +1,13 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+export type ProjectCategory = 'saas' | 'logistics' | 'mobile' | 'ai'
+
 export interface Project {
   name: string
   description: string
   skills: string[]
   images: any[]
+  categories?: ProjectCategory[]
+  categoryLabel?: string
 }
 
 export interface Experience {

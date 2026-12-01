@@ -6,6 +6,23 @@ import JTHREE from '../public/companies/jthreeagency.jpg'
 
 export const experiences: Experience[] = [
   {
+    role: 'Software Developer',
+    company: 'Fiverr',
+    period: 'dic 2022 - Actualidad',
+    description: `<p>Como desarrollador de software freelance en Fiverr, trabajé en múltiples proyectos internacionales, desarrollando aplicaciones y soluciones personalizadas para diferentes clientes.</p>
+<br/>
+<p><strong>Principales logros y responsabilidades:</strong></p>
+<br/>
+<ul>
+<li>- Desarrollo de aplicaciones web y móviles con React, Next.js, Node.js, HTML, CSS y JavaScript.</li>
+<li>- Diseño y optimización de interfaces centradas en el usuario.</li>
+<li>- Trabajo directo con clientes en distintos países, gestionando proyectos de principio a fin: análisis de requerimientos, desarrollo, entrega y soporte.</li>
+<li>- Experiencia en la construcción de soluciones escalables que aportaron valor inmediato a negocios de distintos sectores.</li>
+</ul>
+`,
+    icon: FIVERR
+  },
+  {
     role: 'Ingeniero de Desarrollo',
     company: 'Celuweb',
     period: 'ene 2024 - octubre 2025',
@@ -21,23 +38,6 @@ export const experiences: Experience[] = [
 </ul>
 `,
     icon: CELUWEB
-  },
-  {
-    role: 'Software Developer',
-    company: 'Fiverr',
-    period: 'dic 2022 - ene 2024',
-    description: `<p>Como desarrollador de software freelance en Fiverr, trabajé en múltiples proyectos internacionales, desarrollando aplicaciones y soluciones personalizadas para diferentes clientes.</p>
-<br/>
-<p><strong>Principales logros y responsabilidades:</strong></p>
-<br/>
-<ul>
-<li>- Desarrollo de aplicaciones web y móviles con React, Next.js, Node.js, HTML, CSS y JavaScript.</li>
-<li>- Diseño y optimización de interfaces centradas en el usuario.</li>
-<li>- Trabajo directo con clientes en distintos países, gestionando proyectos de principio a fin: análisis de requerimientos, desarrollo, entrega y soporte.</li>
-<li>- Experiencia en la construcción de soluciones escalables que aportaron valor inmediato a negocios de distintos sectores.</li>
-</ul>
-`,
-    icon: FIVERR
   },
   {
     role: 'Software Developer',
