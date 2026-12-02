@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | JuanDRSoft'
   },
   description:
-    'JuanDRSoft es un estudio de desarrollo de software en Colombia liderado por Juan Diego Ríos Sáenz. Creamos plataformas SaaS, apps móviles, sistemas de mapas y automatización con IA. Experiencia en Celuweb, SOLUTIO, Podo Pro, GLE Smartsales, Tumbust, Gol Manager y Nbases.',
+    'JuanDRSoft es un estudio de desarrollo de software en Colombia liderado por Juan Diego Ríos Sáenz. Creamos plataformas SaaS, apps móviles, sistemas de mapas y automatización con IA. Experiencia en Celuweb, SOLUTIO, Proclinica, GLE Smartsales, Tumbust, Gol Manager y Nbases.',
   keywords: SEO_KEYWORDS,
   authors: [{ name: SITE_CONFIG.founderName, url: `${SITE_URL}/about-us` }],
   creator: SITE_CONFIG.founderName,

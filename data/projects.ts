@@ -11,7 +11,7 @@ import NBASES from '../public/projects/nbases.png'
 
 export const projects: Project[] = [
   {
-    name: 'Podo Pro',
+    name: 'Proclinica',
     description:
       'Colaboración en la construcción de este proyecto SaaS para el sector de la salud. Manejo de clientes, facturación y gestión de citas.',
     skills: ['React', 'Redux', 'Tailwind CSS', 'CSS', 'HTML', 'TypeScript'],
