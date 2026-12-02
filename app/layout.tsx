@@ -34,6 +34,11 @@ export const metadata: Metadata = {
   publisher: SITE_CONFIG.brandName,
   applicationName: SITE_CONFIG.brandFullName,
   category: 'technology',
+  icons: {
+    icon: [{ url: '/icon.png', type: 'image/png' }],
+    shortcut: '/icon.png',
+    apple: '/icon.png'
+  },
   alternates: {
     canonical: '/',
     languages: {

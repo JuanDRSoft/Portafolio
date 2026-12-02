@@ -13,9 +13,9 @@ export default function manifest(): MetadataRoute.Manifest {
     lang: 'es-CO',
     icons: [
       {
-        src: '/favicon.ico',
-        sizes: 'any',
-        type: 'image/x-icon'
+        src: '/icon.png',
+        sizes: '409x329',
+        type: 'image/png'
       }
     ]
   }
