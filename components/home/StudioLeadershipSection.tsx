@@ -16,7 +16,7 @@ const StudioLeadershipSection = () => {
               </h2>
               <p className="mt-4 text-slate-300 text-sm sm:text-base leading-relaxed">
                 Liderado por <strong className="text-white">Juan Diego Ríos Sáenz</strong>{' '}
-                (Ingeniero de Software &amp; Arquitecto Full-Stack),{' '}
+                (Desarrollador de Software Full-Stack),{' '}
                 <strong className="text-blue-400">JuanDRSoft</strong> nace en Colombia para ofrecer
                 a empresas y fundadores acceso directo a desarrollo de software senior sin la
                 burocracia ni los sobrecostos de las agencias tradicionales.
