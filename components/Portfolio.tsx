@@ -8,6 +8,7 @@ import ProcessSection from './home/ProcessSection'
 import TechStackSection from './home/TechStackSection'
 import ReviewsSection from './home/ReviewsSection'
 import StudioLeadershipSection from './home/StudioLeadershipSection'
+import ToolsShowcaseSection from './home/ToolsShowcaseSection'
 import QuoteSection from './home/QuoteSection'
 
 export default function Portfolio() {
@@ -39,6 +40,7 @@ export default function Portfolio() {
       <TechStackSection />
       <ReviewsSection />
       <StudioLeadershipSection />
+      <ToolsShowcaseSection />
       <QuoteSection />
     </main>
   )

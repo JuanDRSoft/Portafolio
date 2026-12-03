@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { JetBrains_Mono, Plus_Jakarta_Sans } from 'next/font/google'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import GoogleAnalytics from '@/components/GoogleAnalytics'
 import { SEO_KEYWORDS, SITE_CONFIG, SITE_URL } from '@/lib/seo'
 import './globals.css'
 
@@ -77,7 +78,14 @@ export const metadata: Metadata = {
     'geo.placename': 'Armenia, Quindío, Colombia',
     'geo.position': '4.533889;-75.681111',
     ICBM: '4.533889, -75.681111'
-  }
+  },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? {
+        verification: {
+          google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+        }
+      }
+    : {})
 }
 
 export default function RootLayout({
@@ -90,6 +98,7 @@ export default function RootLayout({
       <body
         className={`${plusJakartaSans.variable} ${jetBrainsMono.variable} font-sans antialiased bg-[#070B14] text-[#F8FAFC] selection:bg-blue-500/30 selection:text-blue-200 overflow-x-hidden`}
       >
+        <GoogleAnalytics />
         <Header />
         {children}
         <Footer />
