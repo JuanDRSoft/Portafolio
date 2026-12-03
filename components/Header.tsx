@@ -14,6 +14,7 @@ const DESKTOP_NAV_ITEMS = [
   { label: 'Proceso', href: '/#proceso', sectionId: 'proceso' },
   { label: 'Stack', href: '/#stack', sectionId: 'stack' },
   { label: 'Clientes', href: '/#resenas', sectionId: 'resenas' },
+  { label: 'Herramientas', href: '/herramientas' },
   { label: 'About Us', href: '/about-us' }
 ]
 
@@ -23,6 +24,7 @@ const MOBILE_NAV_ITEMS = [
   { label: 'Cómo Trabajamos', href: '/#proceso', sectionId: 'proceso' },
   { label: 'Stack & Arquitectura', href: '/#stack', sectionId: 'stack' },
   { label: 'Respaldo Internacional', href: '/#resenas', sectionId: 'resenas' },
+  { label: 'Herramientas Gratis', href: '/herramientas' },
   { label: 'About Us', href: '/about-us' }
 ]
 
@@ -39,7 +41,7 @@ const Header = () => {
   }
 
   return (
-    <header className="fixed top-0 inset-x-0 z-50 border-b border-slate-800/70 bg-[#070B14]/80 backdrop-blur-xl">
+    <header className="fixed top-0 inset-x-0 z-50 border-b border-slate-800/70 bg-[#070B14]/80 backdrop-blur-xl print:hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
         {/* Logo Estudio */}
         <Link href="/" onClick={() => setMenuOpen(false)} className="flex items-center group">
@@ -52,16 +54,18 @@ const Header = () => {
         </Link>
 
         {/* Enlaces Desktop */}
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
           {DESKTOP_NAV_ITEMS.map((item) => {
-            const isActive = !item.sectionId && pathname === item.href
+            const isActive =
+              !item.sectionId && (pathname === item.href || pathname.startsWith(`${item.href}/`))
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={(e) => handleLinkClick(e, item.sectionId)}
-                className={`transition-colors ${isActive ? 'text-white font-semibold' : 'hover:text-white'
-                  }`}
+                className={`transition-colors ${
+                  isActive ? 'text-white font-semibold' : 'hover:text-white'
+                }`}
               >
                 {item.label}
               </Link>
@@ -93,7 +97,8 @@ const Header = () => {
       {menuOpen && (
         <div className="md:hidden border-t border-slate-800 bg-[#070B14]/95 backdrop-blur-xl px-4 pt-3 pb-5 space-y-2">
           {MOBILE_NAV_ITEMS.map((item) => {
-            const isActive = !item.sectionId && pathname === item.href
+            const isActive =
+              !item.sectionId && (pathname === item.href || pathname.startsWith(`${item.href}/`))
             return (
               <Link
                 key={item.href}

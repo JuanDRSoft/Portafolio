@@ -6,7 +6,7 @@ import Image from 'next/image'
 
 const Footer = () => {
   return (
-    <footer className="border-t border-slate-800/80 bg-[#050810] py-12">
+    <footer className="border-t border-slate-800/80 bg-[#050810] py-12 print:hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-slate-800/70">
           <div>
@@ -50,7 +50,7 @@ const Footer = () => {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} JuanDRSoft. Todos los derechos reservados.</p>
-          <div className="flex items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-5 gap-y-2.5">
             <a
               href="https://github.com/JuanDRSoft"
               target="_blank"
@@ -72,6 +72,42 @@ const Footer = () => {
             </Link>
             <Link href="/#casos" className="hover:text-slate-300 transition-colors">
               Casos de Éxito
+            </Link>
+            <Link href="/herramientas" className="hover:text-slate-300 transition-colors">
+              Herramientas
+            </Link>
+            <Link href="/herramientas/cotizador" className="hover:text-slate-300 transition-colors">
+              Cotizador PDF
+            </Link>
+            <Link
+              href="/herramientas/generador-qr"
+              className="hover:text-slate-300 transition-colors"
+            >
+              Generador QR
+            </Link>
+            <Link
+              href="/herramientas/cuenta-de-cobro"
+              className="hover:text-slate-300 transition-colors"
+            >
+              Cuenta de Cobro
+            </Link>
+            <Link
+              href="/herramientas/calculadora-roi-automatizacion"
+              className="hover:text-slate-300 transition-colors"
+            >
+              Calculadora ROI
+            </Link>
+            <Link
+              href="/herramientas/generador-codigo-barras"
+              className="hover:text-slate-300 transition-colors"
+            >
+              Códigos de Barras
+            </Link>
+            <Link
+              href="/herramientas/calculadora-iva"
+              className="hover:text-slate-300 transition-colors"
+            >
+              Calculadora IVA
             </Link>
             <Link href="/about-us" className="hover:text-slate-300 transition-colors">
               About Us
