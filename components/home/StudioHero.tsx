@@ -45,11 +45,11 @@ const StudioHero = () => {
 
         {/* Título Principal H1 */}
         <h1 className="max-w-4xl mx-auto text-4xl sm:text-5xl lg:text-[62px] font-extrabold tracking-tight text-white leading-[1.12]">
-          Construimos software a medida, plataformas{' '}
+          Software a medida,{' '}
           <span className="bg-gradient-to-r from-blue-400 via-cyan-300 to-blue-500 bg-clip-text text-transparent">
-            SaaS y automatizaciones
+            SaaS y automatización
           </span>{' '}
-          que escalan tu operación.
+          que escalan tu negocio.
         </h1>
 
         {/* Subtítulo */}

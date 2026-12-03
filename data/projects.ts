@@ -1,12 +1,12 @@
 import { Project } from '@/types'
-import GLE from '../public/projects/gle.png'
+import BALTO from '../public/projects/balto.png'
 import PRO from '../public/projects/proclinica.png'
 import TUMBUST from '../public/projects/tumbust.png'
-import BYRON from '../public/projects/byron.png'
+import AGENDATARIO from '../public/projects/agendatario.png'
 import GOL from '../public/projects/gol.png'
 import CW from '../public/projects/cw.png'
 import CW2 from '../public/projects/cw2.png'
-import CW3 from '../public/projects/cw3.png'
+import COLOMBIA_GASTROMAP from '../public/projects/colombiagastromap.png'
 import NBASES from '../public/projects/nbases.png'
 
 export const projects: Project[] = [
@@ -20,12 +20,13 @@ export const projects: Project[] = [
     categoryLabel: 'HealthTech · SaaS'
   },
   {
-    name: 'GLE Smartsales',
+    name: 'Balto',
     description:
-      'Creación de aplicación web para GLE Smartsales, gestión comercial y estadísticas.',
+      'Creación de aplicación web y mobile para la gestión de veterinarias, Spa de mascotas y Grooming.',
     skills: [
       'React',
       'Tailwind CSS',
+      'flutter',
       'Redux',
       'CSS',
       'HTML',
@@ -34,7 +35,7 @@ export const projects: Project[] = [
       'Node.js',
       'PostgreSQL'
     ],
-    images: [GLE],
+    images: [BALTO],
     categories: ['saas'],
     categoryLabel: 'Software Empresarial · Web'
   },
@@ -63,10 +64,10 @@ export const projects: Project[] = [
     categoryLabel: 'Logística · Rastreo'
   },
   {
-    name: 'Celuweb 2.0 Mapa de censo',
-    description: 'Creación de mapa para la gestión del censo de empresas en la base de datos.',
+    name: 'Colombia Gastromap',
+    description: 'Creación de mapa interactivo para la exploracion de restaurantes en Colombia ademas de un CRM para la gestión de los mismos.',
     skills: ['React', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Google Maps'],
-    images: [CW3],
+    images: [COLOMBIA_GASTROMAP],
     categories: ['logistics'],
     categoryLabel: 'Geolocalización · Mapas'
   },
@@ -80,12 +81,12 @@ export const projects: Project[] = [
     categoryLabel: 'Web & Mobile App'
   },
   {
-    name: 'App de Recaudos',
-    description: 'Creación de app móvil para la gestión de recaudos de dinero.',
-    skills: ['React Native', 'Firebase', 'TypeScript'],
-    images: [BYRON],
-    categories: ['mobile'],
-    categoryLabel: 'App Móvil · FinTech'
+    name: 'Agendatario',
+    description: 'Creación de app web y mobile para la gestión de citas de barberías, salones de belleza, veterinarias, etc.',
+    skills: ['React', 'Firebase', 'TypeScript', 'Node.js', 'PostgreSQL'],
+    images: [AGENDATARIO],
+    categories: ['saas', 'mobile'],
+    categoryLabel: 'App Web · FinTech'
   },
   {
     name: 'Nbases Extensión para Google Chrome',

@@ -28,7 +28,7 @@ const StudioLeadershipSection = () => {
                 <span className="text-slate-200">JThreeAgency</span>,{' '}
                 <span className="text-slate-200">Tumbust</span>) y soluciones SaaS y de IA (
                 <span className="text-slate-200">Proclinica</span>,{' '}
-                <span className="text-slate-200">GLE Smartsales</span>,{' '}
+                <span className="text-slate-200">Balto</span>,{' '}
                 <span className="text-slate-200">Gol Manager</span>,{' '}
                 <span className="text-slate-200">Nbases</span>) para clientes en Colombia, Estados
                 Unidos, Canadá, Europa y Latinoamérica.
