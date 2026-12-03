@@ -80,16 +80,16 @@ export default function ToolsShowcaseSection() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {tools.map((tool) => (
+          {tools.map((tool, idx) => (
             <Link
               key={tool.slug}
               href={`/herramientas/${tool.slug}`}
-              className="reveal studio-card group rounded-2xl p-6 flex flex-col justify-between"
+              className={`reveal reveal-delay-${(idx % 3) + 1} studio-card group rounded-2xl p-6 flex flex-col justify-between`}
             >
               <div>
                 <div className="flex items-start justify-between gap-3">
                   <div
-                    className={`w-11 h-11 rounded-xl border flex items-center justify-center ${ACCENT_ICON[tool.accent]}`}
+                    className={`w-11 h-11 rounded-xl border flex items-center justify-center transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3 ${ACCENT_ICON[tool.accent]}`}
                   >
                     {renderIcon(tool.icon)}
                   </div>

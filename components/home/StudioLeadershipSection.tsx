@@ -36,29 +36,33 @@ const StudioLeadershipSection = () => {
               <div className="mt-5">
                 <Link
                   href="/about-us"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-400 hover:text-cyan-300 transition-colors"
+                  className="group inline-flex items-center gap-2 text-sm font-semibold text-cyan-400 hover:text-cyan-300 transition-colors"
                 >
                   <span>Conoce la trayectoria completa de Juan Diego Ríos Sáenz</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </div>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <div className="p-4 rounded-2xl bg-slate-950/80 border border-slate-800">
+              <div className="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-blue-500/40 transition-colors">
                 <div className="text-xs font-mono text-slate-400">DIRECCIÓN TÉCNICA</div>
                 <div className="text-base font-bold text-white mt-0.5">Juan Diego Ríos Sáenz</div>
                 <div className="text-xs text-blue-400 mt-0.5">
                   Founder &amp; Lead Software Architect
                 </div>
               </div>
-              <div className="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 flex items-center justify-between">
+              <div className="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-emerald-500/40 transition-colors flex items-center justify-between">
                 <div>
                   <div className="text-xs font-mono text-slate-400">UBICACIÓN &amp; COBERTURA</div>
                   <div className="text-sm font-semibold text-white mt-0.5">
                     Armenia, Colombia · Remoto Global
                   </div>
                 </div>
-                <span className="px-2.5 py-1 rounded-full text-xs font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
+                  </span>
                   Disponible
                 </span>
               </div>

@@ -78,21 +78,22 @@ const ServicesSection = () => {
 
         {/* Grid 4 Tarjetas de Servicio */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {SERVICES.map((service) => {
+          {SERVICES.map((service, idx) => {
             const Icon = service.icon
+            const delayClass = `reveal-delay-${idx + 1}`
             return (
               <div
                 key={service.code}
-                className="studio-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between reveal"
+                className={`studio-card group rounded-2xl p-7 sm:p-8 flex flex-col justify-between reveal ${delayClass}`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-6">
                     <div
-                      className={`w-12 h-12 rounded-xl border flex items-center justify-center ${service.iconClasses}`}
+                      className={`w-12 h-12 rounded-xl border flex items-center justify-center transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3 ${service.iconClasses}`}
                     >
                       <Icon className="w-6 h-6" />
                     </div>
-                    <span className="font-mono text-xs text-slate-500 font-semibold">
+                    <span className="font-mono text-xs text-slate-500 group-hover:text-cyan-400 transition-colors font-semibold">
                       {service.code}
                     </span>
                   </div>

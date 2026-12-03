@@ -70,14 +70,15 @@ const CaseStudiesSection = () => {
 
         {/* Grid de Casos de Éxito */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-                {filteredProjects.map((project) => {
-                  const primaryCategory = project.categories?.[0] ?? 'saas'
-                  const categoryColor = CATEGORY_TEXT_COLORS[primaryCategory]
+          {filteredProjects.map((project, idx) => {
+            const primaryCategory = project.categories?.[0] ?? 'saas'
+            const categoryColor = CATEGORY_TEXT_COLORS[primaryCategory]
 
             return (
               <article
-                key={project.name}
-                className="studio-card rounded-2xl overflow-hidden flex flex-col justify-between group"
+                key={`${activeFilter}-${project.name}`}
+                style={{ animationDelay: `${idx * 65}ms` }}
+                className="studio-card animate-card-pop rounded-2xl overflow-hidden flex flex-col justify-between group"
               >
                 <div>
                   {/* Imagen del proyecto */}

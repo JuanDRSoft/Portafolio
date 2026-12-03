@@ -24,6 +24,24 @@ const STACK_LAYERS = [
   }
 ]
 
+const MARQUEE_TECHS = [
+  'React 19',
+  'Next.js 16',
+  'TypeScript',
+  'React Native',
+  'Node.js',
+  'PostgreSQL',
+  'Supabase',
+  'Redis',
+  'Docker',
+  'n8n Automation',
+  'OpenAI / LLMs',
+  'Evolution API',
+  'HERE Maps',
+  'Google Maps API',
+  'Tailwind CSS'
+]
+
 const TechStackSection = () => {
   return (
     <section id="stack" className="py-20 lg:py-28 border-t border-slate-800/60 bg-slate-950/40">
@@ -42,12 +60,17 @@ const TechStackSection = () => {
         </div>
 
         <div className="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {STACK_LAYERS.map((layer) => {
+          {STACK_LAYERS.map((layer, idx) => {
             const Icon = layer.icon
             return (
-              <div key={layer.title} className="studio-card rounded-2xl p-7 reveal">
+              <div
+                key={layer.title}
+                className={`studio-card group rounded-2xl p-7 reveal reveal-delay-${idx + 1}`}
+              >
                 <div className="flex items-center gap-3 mb-5">
-                  <div className={`p-2.5 rounded-lg border ${layer.iconClasses}`}>
+                  <div
+                    className={`p-2.5 rounded-lg border transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3 ${layer.iconClasses}`}
+                  >
                     <Icon className="w-5 h-5" />
                   </div>
                   <h3 className="text-lg font-bold text-white">{layer.title}</h3>
@@ -57,7 +80,7 @@ const TechStackSection = () => {
                   {layer.items.map((item) => (
                     <span
                       key={item}
-                      className="font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/80 text-slate-200"
+                      className="font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/80 text-slate-200 hover:border-blue-500/50 hover:text-white hover:-translate-y-0.5 transition-all"
                     >
                       {item}
                     </span>
@@ -66,6 +89,21 @@ const TechStackSection = () => {
               </div>
             )
           })}
+        </div>
+
+        {/* Cinta continua de tecnologías (pausa al pasar el cursor) */}
+        <div className="mt-12 overflow-hidden marquee-mask reveal">
+          <div className="animate-marquee gap-3 py-1">
+            {[...MARQUEE_TECHS, ...MARQUEE_TECHS].map((tech, idx) => (
+              <span
+                key={`${tech}-${idx}`}
+                className="mx-1.5 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-slate-800/90 bg-slate-900/60 text-xs font-mono text-slate-400 whitespace-nowrap hover:border-cyan-500/40 hover:text-cyan-300 transition-colors"
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/70" />
+                {tech}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

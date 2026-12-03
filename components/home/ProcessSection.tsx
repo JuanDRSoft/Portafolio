@@ -47,14 +47,25 @@ const ProcessSection = () => {
         </div>
 
         <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
-          {STEPS.map((step) => (
-            <div key={step.number} className="studio-card rounded-2xl p-6 relative reveal">
+          {/* Línea conectora luminosa en escritorio */}
+          <div
+            aria-hidden="true"
+            className="hidden lg:block pointer-events-none absolute top-11 left-12 right-12 h-px bg-gradient-to-r from-blue-500/40 via-cyan-400/40 to-emerald-400/40"
+          />
+
+          {STEPS.map((step, idx) => (
+            <div
+              key={step.number}
+              className={`studio-card group rounded-2xl p-6 relative reveal reveal-delay-${idx + 1}`}
+            >
               <div
-                className={`w-11 h-11 rounded-xl border flex items-center justify-center font-mono font-bold mb-5 ${step.badgeClasses}`}
+                className={`w-11 h-11 rounded-xl border flex items-center justify-center font-mono font-bold mb-5 transition-transform duration-300 group-hover:scale-110 group-hover:-translate-y-0.5 ${step.badgeClasses}`}
               >
                 {step.number}
               </div>
-              <h3 className="text-lg font-bold text-white">{step.title}</h3>
+              <h3 className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
+                {step.title}
+              </h3>
               <p className="mt-2.5 text-sm text-slate-400 leading-relaxed">{step.description}</p>
             </div>
           ))}

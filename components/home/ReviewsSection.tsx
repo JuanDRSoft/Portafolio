@@ -41,7 +41,7 @@ const ReviewsSection = () => {
           {testimonials.map((testimonial, idx) => (
             <div
               key={testimonial.name}
-              className="studio-card rounded-2xl p-7 flex flex-col justify-between reveal"
+              className={`studio-card rounded-2xl p-7 flex flex-col justify-between reveal reveal-delay-${(idx % 3) + 1}`}
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
